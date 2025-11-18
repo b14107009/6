@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "APP 节日类-花瓣网|陪你做生活的设计师 | @华夏基金 的个人主页 - 微博.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
